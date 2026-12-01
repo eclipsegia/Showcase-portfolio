@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project — Gianna Beenen</title>
+<meta name="description" content="Project uit het portfolio van Gianna Beenen, ICT-student aan Fontys Tilburg.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<header class="site-header">
+  <nav class="nav" aria-label="Hoofdmenu">
+    <a href="index.html" class="logo">GB.</a>
+    <div class="nav-links">
+      <a href="index.html#over-mij">Over mij</a>
+      <a href="index.html#projecten">Projecten</a>
+      <a href="index.html#contact" class="is-vol">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<!-- De inhoud wordt gevuld door js/main.js, met de gegevens uit js/projecten.js.
+     Welk project getoond wordt, staat in de link: project.html?id=01 -->
+<main data-project>
+  <noscript><p class="sectie">Zet JavaScript aan om dit project te zien.</p></noscript>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="sectie-nr footer-sectie-nr">(04) — CONTACT</div>
+  <h2>Zeg<br>hallo<span class="punt">.</span></h2>
+  <div class="cta-rij">
+    <a href="index.html#contact" class="cta cta--vol">Neem contact op →</a>
+    <a href="index.html#index" class="cta">Alle projecten</a>
+  </div>
+  <div class="footer-voet">
+    <span>Gianna Beenen</span>
+    <span class="mono">© <span data-jaar>2026</span> — ICT FONTYS TILBURG</span>
+    <a href="#top">Terug naar boven ↑</a>
+  </div>
+</footer>
+
+<script src="js/projecten.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

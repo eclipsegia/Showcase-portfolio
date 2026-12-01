@@ -1,0 +1,12 @@
+{
+  "name": "showcase-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Showcase portfolio van Gianna Beenen",
+  "scripts": {
+    "dev": "vite --open"
+  },
+  "devDependencies": {
+    "vite": "8.3.8"
+  }
+}
